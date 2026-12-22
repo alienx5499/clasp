@@ -12,7 +12,7 @@
       {
         devShell = with pkgs; mkShell {
           buildInputs = [
-            nodejs_22
+            nodejs_24
             nodePackages.prettier
           ];
         };
